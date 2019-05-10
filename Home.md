@@ -74,4 +74,21 @@ URLs are awesome b/c they link to more data, but they're a bit of a headache to 
        <tag:timrdf@gmail.com,2019-05-09:food/likes> 
           dbp:Beer .
 
+If we see some commonalities among the places that my friends live and the things they like, we could relate them with more triples like those below. We can also start grabbing and reusing URLs that others have already defined and put up on the Web.
+    
+    @prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+    @prefix food:  <http://data.lirmm.fr/ontologies/food#> .
+    @prefix bevon: <http://rdfs.co/bevon/> .
+    @prefix gn:    <http://www.geonames.org/ontology#> .
+
+    dbp:Beer rdfs:subClassOf bevon:AlcoholicBeverage .
+    dbp:Beer rdfs:subClassOf bevon:AlcoholicBeverage .
+    bevon:AlcoholicBeverage rdfs:subClassOf food:Food .
+    dbp:Upside-down_cake    rdfs:subClassOf food:Food .
+
+    dbp:New_York   gn:parentFeature <http://www.geonames.org/6252001/> .
+    dbp:California gn:parentFeature <http://www.geonames.org/6252001/> .
+
+    <http://www.geonames.org/6252001/> rdfs:label "United States"@en .
+
 [[Installing a triple store]]
