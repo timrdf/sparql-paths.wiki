@@ -77,6 +77,7 @@ URLs are awesome b/c they link to more data, but they're a bit of a headache to 
 If we see some commonalities among the places where my friends live and the things that we like, we could relate them with more triples like those shown below. We can also start grabbing and reusing URLs that others have already defined and published on the Web for us to find.
     
     @prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+    @prefix dbp:   <http://dbpedia.org/resource/> .
     @prefix food:  <http://data.lirmm.fr/ontologies/food#> .
     @prefix bevon: <http://rdfs.co/bevon/> .
     @prefix gn:    <http://www.geonames.org/ontology#> .
