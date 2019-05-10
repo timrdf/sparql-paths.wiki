@@ -23,4 +23,16 @@ Guess what!? I also like beer, so I can say this second thing about myself using
           <https://en.wikipedia.org/wiki/Upside-down_cake>,
           <http://dbpedia.org/resource/Beer> .
 
+I should also probably say a bit more about myself, like that I'm a person, I have a nickname that I go by, and that I know some other people:
+
+    <http://purl.org/twc/id/person/TimLebo> 
+       a <http://xmlns.com/foaf/0.1/Person>;
+       <http://xmlns.com/foaf/0.1/nick> "Tim";
+       <http://xmlns.com/foaf/0.1/knows> 
+          <http://kasei.us/about/foaf.xrdf#greg>,
+          <http://purl.org/twc/id/person/NicholasDelRio>;
+       <tag:timrdf@gmail.com,2019-05-09:food/likes> 
+          <https://en.wikipedia.org/wiki/Upside-down_cake>,
+          <http://dbpedia.org/resource/Beer> .
+
 [[Installing a triple store]]
