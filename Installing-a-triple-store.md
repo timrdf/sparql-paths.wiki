@@ -4,6 +4,6 @@ Head over to http://graphdb.ontotext.com and download "GraphDB Free".
 
 Go to http://localhost:7200/import#user, "Upload RDF files", "Choose" [drinking-buddies.trig](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/drinking-buddies.trig) on your file system, click the orange "Import" button on the right of the new row entry in the table. Choose "From data" radio button, then click "Import".
 
-Go to http://localhost:7200/sparql and type in (https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.sparql)[people.sparql] and click orange "Run" button to see the results as in:
+Go to http://localhost:7200/sparql and type in [people.sparql](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.sparql) and click orange "Run" button to see the results as in:
 
 <img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.png"/>
