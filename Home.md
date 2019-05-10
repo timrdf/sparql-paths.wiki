@@ -53,7 +53,7 @@ I should also say a bit more about the people that I know and the things that I 
        <tag:timrdf@gmail.com,2019-05-09:food/likes> 
           <http://dbpedia.org/resource/Beer> .
 
-URLs are awesome b/c they link to more data, but they're a bit of a headache to read when you start to get lots of triples. So, **prefixes** can be used to abbreviate common namespaces. So, we can rewrite the those same triples about my friends like the following.
+URLs are awesome b/c they link to more data, but they're a bit of a headache to read when you start to get lots of triples. So, **prefixes** can be used to abbreviate common namespaces. Using prefixes, we can rewrite the same triples about my friends in a way that's a bit more readable:
 
     @prefix foaf: <http://xmlns.com/foaf/0.1/> .
     @prefix dbp:  <http://dbpedia.org/resource/> .
