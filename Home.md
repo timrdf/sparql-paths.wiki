@@ -35,4 +35,22 @@ I should also probably say a bit more about myself, like that I'm a person, I ha
           <https://en.wikipedia.org/wiki/Upside-down_cake>,
           <http://dbpedia.org/resource/Beer> .
 
+I should also say a bit more about the people that I know and the things that I like so that you and others can learn more about me by learning how I relate to all of those things:
+
+    <http://kasei.us/about/foaf.xrdf#greg> 
+       a <http://xmlns.com/foaf/0.1/Person>;
+       <http://xmlns.com/foaf/0.1/nick> "Greg";
+       <http://xmlns.com/foaf/0.1/based_near> 
+          <http://dbpedia.org/resource/California>;
+       <tag:timrdf@gmail.com,2019-05-09:food/likes> 
+          <http://dbpedia.org/resource/Beer> .
+
+    <http://purl.org/twc/id/person/NicholasDelRio> 
+       a <http://xmlns.com/foaf/0.1/Person>;
+       <http://xmlns.com/foaf/0.1/nick> "Nick";
+       <http://xmlns.com/foaf/0.1/based_near> 
+          <http://dbpedia.org/resource/New_York>;
+       <tag:timrdf@gmail.com,2019-05-09:food/likes> 
+          <http://dbpedia.org/resource/Beer> .
+
 [[Installing a triple store]]
