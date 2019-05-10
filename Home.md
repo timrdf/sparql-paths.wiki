@@ -6,9 +6,9 @@ The [[Resource Description Framework]] is a data model. It can be used to repres
 
 For example, let's say that I'd like to tell you that I like pineapple upside down cake. To do that, I need to talk about me, pineapple upside down cake, and "liking" something. I can do that by asserting an RDF triple:
 
-   <http://purl.org/twc/id/person/TimLebo> 
-      <tag:timrdf@gmail.com,2019-05-09:food/likes> 
-         <https://en.wikipedia.org/wiki/Upside-down_cake> .
+    <http://purl.org/twc/id/person/TimLebo> 
+       <tag:timrdf@gmail.com,2019-05-09:food/likes> 
+          <https://en.wikipedia.org/wiki/Upside-down_cake> .
 
 Can't use http://contextus.net/ontology/ontomedia/ext/common/trait#likes
 Can't use http://purl.org/spar/cito/likes
