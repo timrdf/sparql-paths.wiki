@@ -74,7 +74,7 @@ URLs are awesome b/c they link to more data, but they're a bit of a headache to 
        <tag:timrdf@gmail.com,2019-05-09:food/likes> 
           dbp:Beer .
 
-If we see some commonalities among the places that my friends live and the things they like, we could relate them with more triples like those below. We can also start grabbing and reusing URLs that others have already defined and put up on the Web.
+If we see some commonalities among the places where my friends live and the things that we like, we could relate them with more triples like those shown below. We can also start grabbing and reusing URLs that others have already defined and published on the Web for us to find.
     
     @prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
     @prefix food:  <http://data.lirmm.fr/ontologies/food#> .
