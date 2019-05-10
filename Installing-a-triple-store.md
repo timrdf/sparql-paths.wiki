@@ -4,6 +4,14 @@ Head over to http://graphdb.ontotext.com and download "GraphDB Free".
 
 Go to http://localhost:7200/import#user, "Upload RDF files", "Choose" [drinking-buddies.trig](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/drinking-buddies.trig) on your file system, click the orange "Import" button on the right of the new row entry in the table. Choose "From data" radio button, then click "Import".
 
+# Looking at the full database 
+
+Going to the [Explore > Explore Graphs](http://localhost:7200/graphs) from the left menu and clicking on the link "https://github.com/timrdf/sparql-paths/wiki" will show a table of all of the triples that you've loaded:
+
+<a href="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/graphdb-spoc-table.png"><img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/graphdb-spoc-table.png"/></a>
+
+# Running some SPARQL queries 
+
 Go to http://localhost:7200/sparql and type in [people.sparql](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.sparql) and click orange "Run" button to see the results as in:
 
 <img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.png"/>
