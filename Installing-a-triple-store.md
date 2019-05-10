@@ -1,6 +1,10 @@
+# Get the database software
+
 Head over to http://graphdb.ontotext.com and download "GraphDB Free".
 * It asks for your name / company / position / industry and will email you a link to download the application. 
 * There is an ".app/.exe" version that lets you launch the application and it will host the database on your local machine at http://localhost:7200. This is the easiest way to get started, but there is also a server installation package that lets you install it in a developer-style build and deploy.
+
+# Loading RDF using the database GUI
 
 Go to http://localhost:7200/import#user, "Upload RDF files", "Choose" [drinking-buddies.trig](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/drinking-buddies.trig) on your file system, click the orange "Import" button on the right of the new row entry in the table. Choose "From data" radio button, then click "Import".
 
