@@ -6,4 +6,4 @@ Go to http://localhost:7200/import#user, "Upload RDF files", "Choose" [drinking-
 
 Go to http://localhost:7200/sparql and type in (https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.sparql)[people.sparql] and click orange "Run" button to see the results as in:
 
-<img src="data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.png"/>
+<img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.png"/>
