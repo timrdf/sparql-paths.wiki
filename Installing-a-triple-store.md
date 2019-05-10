@@ -10,6 +10,10 @@ Going to the [Explore > Explore Graphs](http://localhost:7200/graphs) from the l
 
 <a href="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/graphdb-spoc-table.png"><img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/graphdb-spoc-table.png"/></a>
 
+A diagram of the same graph:
+
+<a href="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/drinking-buddies.trig.png"><img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/drinking-buddies.trig.png"/></a>
+
 # Running some SPARQL queries 
 
 Go to http://localhost:7200/sparql and type in [people.sparql](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.sparql) and click orange "Run" button to see the results as in:
