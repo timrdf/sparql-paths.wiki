@@ -53,4 +53,25 @@ I should also say a bit more about the people that I know and the things that I 
        <tag:timrdf@gmail.com,2019-05-09:food/likes> 
           <http://dbpedia.org/resource/Beer> .
 
+URLs are awesome b/c they link to more data, but they're a bit of a headache to read when you start to get lots of triples. So, **prefixes** can be used to abbreviate common namespaces. So, we can rewrite the those same triples about my friends like the following.
+
+    @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+    @prefix dbp:  <http://dbpedia.org/resource/> .
+
+    <http://kasei.us/about/foaf.xrdf#greg> 
+       a foaf:Person;
+       foaf:nick "Greg";
+       foaf:based_near 
+          dbp:California;
+       <tag:timrdf@gmail.com,2019-05-09:food/likes> 
+          dbp:Beer .
+
+    <http://purl.org/twc/id/person/NicholasDelRio> 
+       a foaf:Person;
+       foaf:nick "Nick";
+       foaf:based_near
+          dbp:New_York;
+       <tag:timrdf@gmail.com,2019-05-09:food/likes> 
+          dbp:Beer .
+
 [[Installing a triple store]]
