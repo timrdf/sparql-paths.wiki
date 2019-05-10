@@ -93,3 +93,5 @@ If we see some commonalities among the places where my friends live and the thin
     <http://www.geonames.org/6252001/> rdfs:label "United States"@en .
 
 [[Installing a triple store]]
+
+<img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/graphdb-spoc-table.png"/>
