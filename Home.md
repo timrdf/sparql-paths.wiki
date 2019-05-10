@@ -10,7 +10,7 @@ For example, let's say that I'd like to tell you that I like pineapple upside do
        <tag:timrdf@gmail.com,2019-05-09:food/likes> 
           <https://en.wikipedia.org/wiki/Upside-down_cake> .
 
-Equivalently, I could make the following RDF triple to say the same thing with the following triple, but doing so would be bad for a variety of practical reasons that I'd like to [[discuss later|Choosing the best IRIs]]:
+Equivalently, I could make the following RDF triple to say the same thing, but doing so would not be as good as the triple above for a variety of practical reasons that I'd like to [[discuss later|Choosing the best IRIs]]. In both cases in the triple above and below, there is a *subject* (me), a *predicate* (the liking of something by someone), and the *object* (cake!).
 
     <http://example.org/i> 
        <http://example.org/vocab/likes> 
