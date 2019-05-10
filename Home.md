@@ -16,7 +16,7 @@ Equivalently, I could make the following RDF triple to say the same thing, but d
        <http://example.org/vocab/likes> 
           <http://example.org/vocab/Upside-down_cake> .
 
-Guess what!? I also like beer, so I can say second thing about myself using a second triple:
+Guess what!? I also like beer, so I can say this second thing about myself using a second triple:
 
     <http://purl.org/twc/id/person/TimLebo> 
        <tag:timrdf@gmail.com,2019-05-09:food/likes> 
