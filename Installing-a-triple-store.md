@@ -7,3 +7,11 @@ Go to http://localhost:7200/import#user, "Upload RDF files", "Choose" [drinking-
 Go to http://localhost:7200/sparql and type in [people.sparql](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.sparql) and click orange "Run" button to see the results as in:
 
 <img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people.png"/>
+
+Do the same for [people-nick.sparql](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people-nick.sparql) to get:
+
+<img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people-nick.png"/>
+
+and for [people-nick-knows.sparql](https://github.com/timrdf/sparql-paths/blob/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people-nick-knows.sparql) to get:
+
+<img src="https://raw.githubusercontent.com/timrdf/sparql-paths/master/data/source/timrdf.github.com/drinking-buddies/version/2019-05-09/manual/people-nick-knows.png"/>
