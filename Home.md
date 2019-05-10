@@ -10,9 +10,10 @@ For example, let's say that I'd like to tell you that I like pineapple upside do
        <tag:timrdf@gmail.com,2019-05-09:food/likes> 
           <https://en.wikipedia.org/wiki/Upside-down_cake> .
 
-Can't use http://contextus.net/ontology/ontomedia/ext/common/trait#likes
-Can't use http://purl.org/spar/cito/likes
-Can't use http://purl.org/net/soron/likes
-Just gave up and made my own.
+Equivalently, I could make the following RDF triple to say the same thing with the following triple, but doing so would be bad for a variety of practical reasons that I'd like to [[Choosing the best IRIs|discuss later]]:
+
+    <http://example.org/i> 
+       <http://example.org/vocab/likes> 
+          <http://example.org/vocab/Upside-down_cake> .
 
 [[Installing a triple store]]
